@@ -75,11 +75,13 @@ On the right, your vitals: drag a gauge to set it, click the padlock to lock it.
 | --- | --- |
 | ![Map](docs/carte.jpg) | ![Items](docs/objets.jpg) |
 | ![Nature](docs/nature.jpg) | ![Bestiary](docs/bestiaire.jpg) |
+| ![Building](docs/chantier.jpg) | ![Search](docs/recherche.jpg) |
 | ![Quick wheel](docs/roue.jpg) | ![In game](docs/hud.jpg) |
 
 ## Good to know
 
-- **Tested alone.** Every mod was tried in single player on the current Steam version. Co-op has not been tested yet.
+- **Tested alone.** 230 of the 241 mods were run in single player on the Steam version. Co-op and the actions that change your
+  Steam account have not been tested.
 - **Co-op.** At home or hosting, everything works. As a guest, Canopée follows the host's "cheats" setting: if they are not allowed,
   everything rests. What touches the world (enemies, weather, building) is for the host.
 - **VAC.** Some dedicated servers turn Valve Anti-Cheat on. Switch *Always on* off before joining one.

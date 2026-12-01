@@ -73,11 +73,13 @@ Le cadran de gauche est une coupe de tronc : chaque mod allumé y éclaire un ce
 | --- | --- |
 | ![Carte](docs/carte.jpg) | ![Objets](docs/objets.jpg) |
 | ![Nature](docs/nature.jpg) | ![Bestiaire](docs/bestiaire.jpg) |
+| ![Chantier](docs/chantier.jpg) | ![Recherche](docs/recherche.jpg) |
 | ![Roue rapide](docs/roue.jpg) | ![En jeu](docs/hud.jpg) |
 
 ## Bon à savoir
 
-- **Testé en solo.** Chaque mod a été essayé en solo sur la version Steam actuelle. La coop n'a pas encore été testée.
+- **Testé en solo.** 230 des 241 mods ont été essayés en solo sur la version Steam. La coop et les actions qui modifient ton
+  compte Steam n'ont pas été testées.
 - **Coop.** Chez toi ou en hébergeant, tout marche. Invité chez quelqu'un, Canopée suit le réglage « triches » de l'hôte :
   s'il les interdit, tout reste au repos. Ce qui touche au monde (ennemis, météo, constructions) est réservé à l'hôte.
 - **VAC.** Certains serveurs dédiés activent Valve Anti-Cheat. Coupe *Toujours actif* avant d'y aller.
