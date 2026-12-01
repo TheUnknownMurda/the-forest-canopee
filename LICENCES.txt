@@ -1,0 +1,37 @@
+CANOPÉE - BIBLIOTHÈQUES LIVRÉES AVEC / THIRD-PARTY LIBRARIES
+
+Ces bibliothèques sont livrées sans modification, en fichiers séparés (BepInEx/core et winhttp.dll) que
+l'on peut remplacer. / These libraries are shipped unmodified, as separate files (BepInEx/core and
+winhttp.dll) that can be replaced.
+
+  BepInEx 5.4.23.5      LGPL-2.1   Copyright (C) 2020 BepInEx Team          https://github.com/BepInEx/BepInEx
+  UnityDoorstop 4       LGPL-2.1   NeighTools                               https://github.com/NeighTools/UnityDoorstop
+  HarmonyX              MIT        Copyright (c) 2020 BepInEx               https://github.com/BepInEx/HarmonyX
+  Harmony               MIT        Copyright (c) 2017 Andreas Pardeike      https://github.com/pardeike/Harmony
+  BepInEx.Harmony       MIT        Copyright (c) 2019                       https://github.com/BepInEx/BepInEx.Harmony
+  MonoMod               MIT        Copyright (c) 2015 - 2020 0x0ade         https://github.com/MonoMod/MonoMod
+  Mono.Cecil            MIT        Copyright (c) 2008 - 2015 Jb Evain       https://github.com/jbevain/cecil
+                                   Copyright (c) 2008 - 2011 Novell, Inc.
+
+Le texte de la LGPL-2.1 est dans LGPL-2.1.txt. / The text of the LGPL-2.1 is in LGPL-2.1.txt.
+
+The Forest appartient à Endnight Games. Canopée n'en contient aucun fichier.
+The Forest belongs to Endnight Games. Canopée contains none of its files.
+
+--------------------------------------------------------------------------------------------------------
+The MIT License (HarmonyX, Harmony, BepInEx.Harmony, MonoMod, Mono.Cecil)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

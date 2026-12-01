@@ -1,0 +1,68 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Plugin BepInEx 5 pour The Forest (Unity 5.6.5, Mono .NET 3.5).
+       Compile contre les assemblies du jeu lui-meme : aucun paquet NuGet.
+       Le dossier du jeu vient de local.props (cree par build.ps1) ou de -p:GamePath="..." -->
+  <Import Project="..\..\local.props" Condition="Exists('..\..\local.props')" />
+
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <AssemblyName>Canopee</AssemblyName>
+    <RootNamespace>Canopee</RootNamespace>
+    <Version>1.0.0</Version>
+    <Configurations>Release;Dev</Configurations>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <Deterministic>true</Deterministic>
+    <NoWarn>$(NoWarn);MSB3270;CS0618;CS1701;CS1702;CS0649;CS0414;CS0169</NoWarn>
+    <GamePath Condition="'$(GamePath)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\The Forest</GamePath>
+    <Managed>$(GamePath)\TheForest_Data\Managed</Managed>
+    <BepInExCore>..\..\lib\BepInEx_win_x64\BepInEx\core</BepInExCore>
+    <FrameworkPathOverride>$(Managed)</FrameworkPathOverride>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <NoCompilerStandardLib>true</NoCompilerStandardLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Dev'">
+    <DefineConstants>$(DefineConstants);DEV</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Dev\**" Condition="'$(Configuration)' != 'Dev'" />
+    <EmbeddedResource Include="Assets\**" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(Managed)\mscorlib.dll" Private="false" />
+    <Reference Include="$(Managed)\System.dll" Private="false" />
+    <Reference Include="$(Managed)\System.Core.dll" Private="false" />
+    <Reference Include="$(Managed)\UnityEngine.dll" Private="false" />
+    <Reference Include="$(Managed)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(Managed)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(Managed)\Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="$(Managed)\Assembly-UnityScript.dll" Private="false" />
+    <Reference Include="$(Managed)\TheForest.Commons.dll" Private="false" />
+    <Reference Include="$(Managed)\bolt.dll" Private="false" />
+    <Reference Include="$(Managed)\bolt.user.dll" Private="false" />
+    <Reference Include="$(Managed)\udpkit.dll" Private="false" />
+    <Reference Include="$(Managed)\udpkit.common.dll" Private="false" />
+    <Reference Include="$(Managed)\PlayMaker.dll" Private="false" />
+    <Reference Include="$(Managed)\Rewired_Core.dll" Private="false" />
+    <Reference Include="$(Managed)\SteamworksManaged.dll" Private="false" />
+    <Reference Include="$(BepInExCore)\BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExCore)\0Harmony.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
