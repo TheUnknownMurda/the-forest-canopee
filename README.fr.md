@@ -107,5 +107,8 @@ src/Lanceur        lanceur et installateur, un seul programme (WPF, sans dépend
 lib/               BepInEx 5.4.23.5
 ```
 
-Canopée est livré avec [BepInEx](https://github.com/BepInEx/BepInEx) et les bibliothèques citées dans [LICENCES.txt](LICENCES.txt).
+## Licence
+
+Code sous licence [MIT](LICENSE). Canopée est livré avec [BepInEx](https://github.com/BepInEx/BepInEx) et les bibliothèques citées dans
+[LICENCES.txt](LICENCES.txt), chacune sous sa propre licence.
 The Forest appartient à Endnight Games ; Canopée n'en contient aucun fichier et n'a aucun lien avec le studio.

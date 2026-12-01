@@ -1,5 +1,7 @@
 CANOPÉE - BIBLIOTHÈQUES LIVRÉES AVEC / THIRD-PARTY LIBRARIES
 
+Canopée : MIT, Copyright (c) 2026 TheUnknownMurda, https://github.com/TheUnknownMurda/the-forest-canopee
+
 Ces bibliothèques sont livrées sans modification, en fichiers séparés (BepInEx/core et winhttp.dll) que
 l'on peut remplacer. / These libraries are shipped unmodified, as separate files (BepInEx/core and
 winhttp.dll) that can be replaced.
@@ -19,7 +21,7 @@ The Forest appartient à Endnight Games. Canopée n'en contient aucun fichier.
 The Forest belongs to Endnight Games. Canopée contains none of its files.
 
 --------------------------------------------------------------------------------------------------------
-The MIT License (HarmonyX, Harmony, BepInEx.Harmony, MonoMod, Mono.Cecil)
+The MIT License (Canopée, HarmonyX, Harmony, BepInEx.Harmony, MonoMod, Mono.Cecil)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 associated documentation files (the "Software"), to deal in the Software without restriction, including

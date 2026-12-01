@@ -109,5 +109,8 @@ src/Lanceur        launcher and installer, one program (WPF, no dependency)
 lib/               BepInEx 5.4.23.5
 ```
 
-Canopée ships with [BepInEx](https://github.com/BepInEx/BepInEx) and the libraries listed in [LICENCES.txt](LICENCES.txt).
+## Licence
+
+Code under the [MIT](LICENSE) licence. Canopée ships with [BepInEx](https://github.com/BepInEx/BepInEx) and the libraries listed in
+[LICENCES.txt](LICENCES.txt), each under its own licence.
 The Forest belongs to Endnight Games; Canopée contains none of its files and is not affiliated with them.
